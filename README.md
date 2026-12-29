@@ -1,2 +1,2 @@
-# talking-ludu
-Privacy Policy for Talking Ludu
+# talking-ludo
+Privacy Policy for Talking Ludo
